@@ -14,7 +14,7 @@ bool checkWin(int claimedSquares[5]){
           of known winning values.
         */
 
-        const int winArray[8] = {105, 627, 1131, 1495, 1729, 1431, 3451, 12673};
+        const int winArray[8] = {105, 627, 1131, 1495, 1729, 2431, 3451, 12673};
         const int primes[10] = {0, 3, 5, 7, 11, 13, 17, 19, 23, 29};
         bool win = false;
         bool searching = false;
