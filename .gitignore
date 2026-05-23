@@ -1,0 +1,29 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+a.out
+tictactoaster
+tictactoaster.exe
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+
+# Game output
+results.txt
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
